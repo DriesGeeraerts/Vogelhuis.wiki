@@ -8,7 +8,7 @@ In dit project gaan we vogels in een vogelhuis filmen. Als er beweging wordt ger
 * PIR motion sensor
 * Zonnepaneel
 * Batterij
-* USB-stick
+* USB stick
 
 [Meer info over de componenten](https://github.com/DriesGeeraerts/Vogelhuis/wiki/Componenten)
 
