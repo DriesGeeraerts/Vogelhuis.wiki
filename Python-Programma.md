@@ -1,1 +1,3 @@
-tes
+Ons programma heet camera.py
+
+In dit programma gaan we kijken of er beweging is. Zolang de sensor beweging ziet gaat deze filmen, tegelijk wordt er bijgehouden hoelang er gefilmd wordt. Als er meer dan 300 seconden (5 minuten) gepasseerd zijn waarbij er beweging is, gaat hij een nieuw filmpje starten en het oude opslagen. Hierdoor blijven de filmpjes relatief klein en dus maximus 5 minuten. Als er geen beweging gemeten wordt stopt het programma met filmen.
