@@ -9,4 +9,10 @@ In dit project gaan we vogels in een vogelhuis filmen. Als er beweging wordt ger
 * Zonnepaneel
 *batterij
 
-Meer info over de onderdelen
+[Meer info over de componenten](https://github.com/DriesGeeraerts/Vogelhuis/wiki/Componenten)
+
+## Schema's en installatie
+
+De camera en bewegingssensor zijn gemakkelijk te instaleren. Belangrijk is dat je de juiste pin aansluit voor de bewegingssensor.
+
+[Meer info over de installatie](https://github.com/DriesGeeraerts/Vogelhuis/wiki/Schema's-en-installatie)
