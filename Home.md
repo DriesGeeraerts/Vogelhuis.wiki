@@ -24,7 +24,7 @@ Om de camera en de bewegingssensor te bedien gebruiken we een python programma.
 
 [Meer info over het python script](https://github.com/DriesGeeraerts/Vogelhuis/wiki/Python-Programma)
 
-##Owncloud
+## Owncloud
 
 Voor makkelijk aan de filmpjes te raken, maken we gebruik van owncloud.
 [Meer info over owncloud](https://github.com/DriesGeeraerts/Vogelhuis/wiki/Owncloud)
