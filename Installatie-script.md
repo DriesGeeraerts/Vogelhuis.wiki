@@ -1,0 +1,1 @@
+Voor een gemakkelijke installatie te verzekeren hebben we een script gemaakt. Als u dit runt zou het alles wat
