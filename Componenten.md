@@ -1,4 +1,13 @@
 
+## Raspberry pi 4
+De "computer" die we gaan gebruiken. Dit voert alle programma's uit, en hier worden alles opgeslagen. Alsook worden de sensor en camera hierop aangesloten.
+![Foto raspberry Pi 4](https://cdn.shopify.com/s/files/1/0174/1800/products/raspberry-pi-4-1_1024x1024.jpg?v=1590649458)
+
+## Raspberry Pi NoIR Camera V2 
+De camera die we gaan gebruiken voor onze vogelkast. Wij gebruiken de versie met 8 MP. Deze camera is makkelijk aan te sluiten op de raspberry pi en werkt goed bij weinig licht.
+![Noir Camera Foto](https://www.raspberrypi.org/homepage-9df4b/static/9d1305d5cfb1d51fd578c9051f03fc15/ae23f/d503fd6d0b4792d8863b949e2304dacd6c7422ec_pi-camera-noir-hero-1-1417x1080.jpg)
+
+
 ## Zonnepaneel
 
 We gebruiken een zonnepaneel met een vermogen van 120W/p.
