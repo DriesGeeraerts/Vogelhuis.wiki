@@ -7,7 +7,8 @@ In dit project gaan we vogels in een vogelhuis filmen. Als er beweging wordt ger
 * Raspberry Pi NoIR Camera V2
 * PIR motion sensor
 * Zonnepaneel
-*batterij
+* Batterij
+* USB-stick
 
 [Meer info over de componenten](https://github.com/DriesGeeraerts/Vogelhuis/wiki/Componenten)
 
