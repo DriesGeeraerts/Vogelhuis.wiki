@@ -17,3 +17,10 @@ In dit project gaan we vogels in een vogelhuis filmen. Als er beweging wordt ger
 De camera en bewegingssensor zijn gemakkelijk te instaleren. Belangrijk is dat je de juiste pin aansluit voor de bewegingssensor.
 
 [Meer info over de installatie](https://github.com/DriesGeeraerts/Vogelhuis/wiki/Schema's-en-installatie)
+
+## Python script
+
+Om de camera en de bewegingssensor te bedien gebruiken we een python programma.
+
+[Meer info over het python script](https://github.com/DriesGeeraerts/Vogelhuis/wiki/Python-Programma)
+
