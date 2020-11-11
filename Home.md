@@ -1,0 +1,12 @@
+# Vogelhuis
+
+In dit project gaan we vogels in een vogelhuis filmen. Als er beweging wordt geregistreerd door een pir sensor, gaan we beginnen filmen. Deze worden dan filmpjes van maximum 5 minuten. Om deze filmpjes te bekijken worden de filmpjes automatisch op een owncloud server gezet. De raspberry pi werkt als gateway waardoor je geen internet nodig hebt om deze te downloaden, je kan rechtstreeks verbinden. Hierdoor kan je de filmpjes downloaden en bekijken zonder de vogels te storen. De raspberry pi wordt gevoed door een zonnepaneel. Deze kan ook overige elektriciteit opslaan op een batterij. Zo zou de opstelling autonoom moeten kunnen werken, en dit elke dag 24uur. 
+
+## Componenten
+* Raspberry 4
+* Raspberry Pi NoIR Camera V2
+* PIR motion sensor
+* Zonnepaneel
+*batterij
+
+Meer info over de onderdelen
