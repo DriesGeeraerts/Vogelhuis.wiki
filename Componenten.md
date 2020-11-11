@@ -11,6 +11,11 @@ De camera die we gaan gebruiken voor onze vogelkast. Wij gebruiken de versie met
 Een infrarood bewegingssensor. Hierdoor gaan we zien wanneer een vogel in het nest is en we dus al dan niet moeten filmen.
 ![Foto Pir sensor](https://cdn11.bigcommerce.com/s-am5zt8xfow/images/stencil/1280x1280/products/307/834/api25sth3__60514.1554984728.jpg?c=2)
 
+## USB stick
+
+We gaan een USB stick gebruiken als opslagruimte. Elke USB stick werkt maar hoe groter het geheugen hoe meer video's we kunnen opslagen.
+![USB stick](https://rendering.documents.cimpress.io/v1/columbus/preview?&scene=https%3A%2F%2Fscene.products.cimpress.io%2Fv1%2Fscenes%2Fb7261f7c-a3e1-441d-a89c-3da13a6baeec&width=535)
+
 ## Zonnepaneel
 
 We gebruiken een zonnepaneel met een vermogen van 120W/p.
