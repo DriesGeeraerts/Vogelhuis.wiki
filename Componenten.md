@@ -1,7 +1,13 @@
-# Zonnepaneel
+## Zonnepaneel
 
 We gebruiken een zonnepaneel met een vermogen van 120W/p.
 Dit wordt best geplaats in een hoek van 60° zodat we in de winter wanneer we het zonlicht het meest nodig hebben we dit optimaler opvangen.
-[We kunnen bevoorbeeld dit gebruiken](https://www.solartechnology.co.uk/product/120w-rigid-solar-panel-kit/) 
+[We kunnen bv. deze gebruiken](https://www.solartechnology.co.uk/product/120w-rigid-solar-panel-kit/) 
 
+## Batterij
+Om er zeker van te zijn dat we dag en nacht kunnen filmen, en onze zonne-energie kunnen opslaan, gebruiken we een batterij. Voor snel deze energie op te slaan kunnen we best een gel batterij gebruiken. Volgens onze berekeningen moet deze een capaciteit hebben van 100A/h, en een spanning leveren van 12V. 
+[Deze batterij kan worden gebruikt.](https://www.amazon.com/Renogy-Battery-Marine-Off-grid-Applications/dp/B075RFXHYK/ref=sr_1_3?dchild=1&keywords=gel+battery&qid=1603351078&sr=8-3)
 
+## Regulator
+We kunnen ons zonnepaneel niet zomaar op de batterij aansluiten. We moeten hier nog een regulator tussen plaatsen.
+[Wij gebruiken deze.](https://www.amazon.com/Controller-Battery-Intelligent-Regulator-Adjustable/dp/B072MMDY4F/ref=sr_1_3?dchild=1&keywords=charge+controllers&qid=1603352512&sr=8-3)
