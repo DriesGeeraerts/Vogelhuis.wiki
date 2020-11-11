@@ -1,3 +1,4 @@
+
 ## Zonnepaneel
 
 We gebruiken een zonnepaneel met een vermogen van 120W/p.
